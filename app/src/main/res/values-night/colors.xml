@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#7986CB</color>
+    <color name="colorPrimaryDark">#121212</color>
+    <color name="colorAccent">#FF9E40</color>
+    <color name="colorSurface">#1E1E24</color>
+    <color name="colorBackground">#121216</color>
+    <color name="colorTextPrimary">#F3F4F6</color>
+    <color name="colorTextSecondary">#9CA3AF</color>
+    <color name="colorTextHint">#6B7280</color>
+    <color name="colorDivider">#2D2D38</color>
+    <color name="colorSearchBg">#262630</color>
+    <color name="colorChipBg">#2A2D43</color>
+    <color name="colorChipText">#9FA8DA</color>
+    <color name="colorPinBadge">#FBBF24</color>
+    <color name="colorNoteLine">#33FFFFFF</color>
+
+    <!-- Muted Dark-friendly Note Colors -->
+    <color name="note_color_default">#1E1E24</color>
+    <color name="note_color_yellow">#3E3820</color>
+    <color name="note_color_peach">#422E1E</color>
+    <color name="note_color_pink">#422230</color>
+    <color name="note_color_lavender">#352540</color>
+    <color name="note_color_blue">#1E3246</color>
+    <color name="note_color_mint">#1E3A26</color>
+    <color name="note_color_teal">#1C3A38</color>
+</resources>

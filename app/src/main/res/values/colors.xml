@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary App Brand Colors -->
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorAccent">#FF6D00</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorBackground">#F5F6FA</color>
+    <color name="colorTextPrimary">#1F2937</color>
+    <color name="colorTextSecondary">#6B7280</color>
+    <color name="colorTextHint">#9CA3AF</color>
+    <color name="colorDivider">#E5E7EB</color>
+    <color name="colorSearchBg">#EEF1F6</color>
+    <color name="colorChipBg">#E8EAF6</color>
+    <color name="colorChipText">#3F51B5</color>
+    <color name="colorPinBadge">#F59E0B</color>
+    <color name="colorNoteLine">#22000000</color>
+
+    <!-- 8 Curated Pastel Note Background Colors -->
+    <color name="note_color_default">#FFFFFF</color>
+    <color name="note_color_yellow">#FFF9C4</color>
+    <color name="note_color_peach">#FFE0B2</color>
+    <color name="note_color_pink">#F8BBD0</color>
+    <color name="note_color_lavender">#E1BEE7</color>
+    <color name="note_color_blue">#BBDEFB</color>
+    <color name="note_color_mint">#C8E6C9</color>
+    <color name="note_color_teal">#B2DFDB</color>
+</resources>
